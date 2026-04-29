@@ -1,0 +1,25 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'SF Pro Display', 'PingFang SC', 'Helvetica Neue', 'Noto Sans SC', sans-serif;
+  color: #334155;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.panel {
+  @apply rounded-[28px] border border-white/70 bg-white/90 shadow-[0_10px_35px_rgba(15,23,42,0.08)] backdrop-blur;
+}
+
+.btn-primary {
+  @apply rounded-2xl bg-gradient-to-r from-blue-500 to-blue-400 px-4 py-2 text-sm font-medium text-white shadow-md shadow-blue-300/30 transition hover:brightness-105;
+}
+
+.btn-soft {
+  @apply rounded-2xl border border-slate-200 bg-white px-4 py-2 text-sm font-medium text-slate-700 transition hover:bg-slate-50;
+}
